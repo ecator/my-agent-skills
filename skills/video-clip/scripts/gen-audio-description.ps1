@@ -17,7 +17,7 @@ param (
     [Parameter(Mandatory = $true)]
     [System.IO.FileInfo]$InputFile,
     [Parameter(Mandatory = $false)]
-    [string]$Model = "gemini-3.8-flash",
+    [string]$Model = "gemini-4-hydrogen",
     [Parameter(Mandatory = $false)]
     [ValidateSet("low", "medium", "high", "xhigh", "max")]
     [string]$Effort = "medium"
